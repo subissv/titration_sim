@@ -236,6 +236,7 @@ def index(state: State) -> Page:
     return Page(state, [
         colored_box,
         Div([Header("Titration Helper", style_font_family = "Garamond", style_text_align = "center", style_font_size = "30px", style_color = "Indigo"),]),
+        Div(["https://github.com/subissv/chemistry-tutor"], style_font_family = "Garamond", style_text_align = "center", style_font_size = "20px", style_color = "Indigo"),
         Div([
             Row([
                     Button("Intro to Titration", "titration", style_font_family = "Garamond",style_padding = "15px",
